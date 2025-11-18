@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Contato - muffy</title>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="py.html">Python</a>
+        <a href="js.html">JavaScript</a>
+        <a href="html_css.html">HTML & CSS</a>
+    </nav>
+    
+    <div class="container">
+        <div class="jornal-header">
+            <h1>Contato</h1>
+            <div class="data">Entre em contato conosco</div>
+        </div>
+
+        <section class="nivel-section basico">
+            <h2>O que pode me falar sobre o site?</h2>
+            
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>Avaliação do Site</h3>
+                </div>
+                <div class="artigo-conteudo">
+                    <form id="siteEvaluationForm">
+                        <fieldset>
+                            <legend>Como você avalia nosso site?</legend>
+                            
+                            <label for="design">
+                                <input type="checkbox" id="design" name="evaluation" value="design">
+                                Design atrativo
+                            </label>
+                            
+                            <label for="navigation">
+                                <input type="checkbox" id="navigation" name="evaluation" value="navigation">
+                                Navegação fácil
+                            </label>
+                            
+                            <label for="content">
+                                <input type="checkbox" id="content" name="evaluation" value="content">
+                                Conteúdo útil
+                            </label>
+                            
+                            <label for="performance">
+                                <input type="checkbox" id="performance" name="evaluation" value="performance">
+                                Boa performance
+                            </label>
+                            
+                            <label for="accessibility">
+                                <input type="checkbox" id="accessibility" name="evaluation" value="accessibility">
+                                Acessível
+                            </label>
+                            
+                            <label for="mobile">
+                                <input type="checkbox" id="mobile" name="evaluation" value="mobile">
+                                Responsivo em dispositivos móveis
+                            </label>
+                        </fieldset>
+                        
+                        <textarea name="comments" rows="4" cols="50" placeholder="Comentários adicionais..."></textarea>
+                    </form>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>Ações</h3>
+                </div>
+                <div class="artigo-conteudo">
+                    <button type="submit" form="siteEvaluationForm">Enviar Avaliação</button>
+                    <button onclick="window.location.href='https://discord.com/'">Entrar em Contato pelo Discord</button>
+                    <button onclick="window.history.back()">Voltar</button>
+                </div>
+            </article>
+        </section>
+    </div>
+
+    <footer>
+        <p>feito por muffy | <a href="https://github.com/RomanticMuffy" target="_blank">RomanticMuffy</a></p>
+    </footer>
+</body>
+</html>

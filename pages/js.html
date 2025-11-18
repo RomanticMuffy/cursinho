@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>muffy ░░░░░░░░</title>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="py.html">Python</a>
+        <a href="js.html">JavaScript</a>
+        <a href="html_css.html">HTML & CSS</a>
+    </nav>
+    
+    <div class="container">
+        <div class="jornal-header">
+            <h1>JavaScript</h1>
+            <div class="data ascii-art">⠀⠀⠀⠀⢀⡟⠁⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀
+⠀⠀⠀⠀⡾⠃⢴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀
+⠀⠀⠀⣸⠁⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀
+⠀⠀⠀⡇⡀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀
+⠀⠀⢸⣵⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⣼⢿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠉⢸⢼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⢹⣿⣻⠉⠻⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⣼⣿⡇⠀⠘⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⣿⢻⠀⠀⠐⣿⡇⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠋⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⠘⠃⠙⢿⣿⣿⣿⣿⣿⣟⣙⢛⣿⠀⠀⣿⢸⡀⠀⠀⢻⡇⢺⣹⣿⡏⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⠀⠀
+⠀⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣟⠉⠙⠻⣿⣶⣤⣿⡋⠃⠀⠀⢹⠀⢸⡟⣿⠃⣿⠿⣿⣿⣿⢹⣿⡇⠀⢨⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠈⣿⣿⣿⣿⢀⣤⣄⡀⠀⠉⠛⢿⣆⠀⠀⣼⡄⠈⢁⣿⡄⠛⠀⠀⠹⣿⠈⠿⠀⠀⠈⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⢠⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣿⡿⣿⣿⡈⢙⣿⣿⣷⣄⣰⣄⠈⠃⠀⠀⠀⠀⠀⣿⠃⡤⡶⠷⠿⣿⣷⣦⣤⣀⠀⠟⠙⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⡞⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢿⠃⢻⣿⡇⠙⣾⣿⣿⣿⣿⣿⡧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡤⠤⠉⠙⠛⠿⣶⣤⣈⢻⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠋⠈⣿⣿⣿⣿⡏⢸⠃⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢸⡀⠀⢻⣇⠀⠀⠉⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠻⣷⣤⣤⣀⠀⠀⠉⠙⠻⣿⣇⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⣸⢡⣿⣿⣿⣿⡇⡎⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⢿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢲⣿⣾⣿⣿⣿⡷⣦⣤⠀⠘⠆⣽⣿⣿⣿⣿⣿⣿⣿⣿⠞⢁⣾⣿⣿⣿⣿⣇⡇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⠿⠿⢿⠿⠟⠃⠀⠀⠀⢿⣿⢿⣿⣿⣿⣿⡟⠁⣠⣿⣿⣿⣿⣿⠋⣿⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣷⡀⠀⠀⠀⠀⠀⠀⢠⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢼⣿⣿⣮⣛⡻⣿⣷⣿⣿⣿⣿⣿⣿⣿⡏⠀⢹⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣷⣄⠀⠀⠀⠀⠠⣟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⢹⣿⡿⣫⣿⣿⣿⣿⣿⣿⣿⡏⣿⡟⠀⠀⠈⠁⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣧⡀⠀⠀⠄⠈⠛⡿⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡜⢸⣫⣾⣿⣿⣿⣄⠉⠉⠙⠟⠀⠿⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣞⡠⣿⣿⣿⣿⣿⣿⣿⡳⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣿⣷⣄⠀⠀⠀⠈⠙⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣶⠿⠋⣀⣿⣿⣿⣿⣿⣿⣧⠟⡇⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣶⣿⣾⣿⡟⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠤⣖⣮⠟⠋⣡⠴⠚⢁⣿⣿⣿⣿⣿⣿⣟⣿⡇⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⣉⣼⣿⣿⣿⣿⡇⠀⠉⠳⢤⣄⣀⣀⣀⣤⣰⣠⠼⠿⠚⠋⣁⡠⠖⠋⠁⠀⠀⣸⣿⣿⣿⣿⣿⠷⣜⡆⡷⠈⠦⡠⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⣠⠤⣶⣞⣩⣶⣿⣿⣿⣿⣿⣿⣿⣷⠏⠀⠀⠀⠀⢳⡄⠀⠁⠁⠀⢄⣤⠤⠖⠋⠁⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⢿⣿⣆⡀⠘⢦⡀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣀⡤⠚⠉⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠀⠀⠀⣠⣶⣿⣿⣗⠒⠚⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⣿⣿⣿⣿⣿⡿⣿⣿⣿⣿⣤⡀⠙⢦⡀⠀⠀⠀⠀
+⠀⠀⠴⣚⣥⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⢀⣤⣾⣿⣿⣿⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠱⣄⠀⠀⠀
+⣠⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣴⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡀⢸⢣⡀⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⡃⠉⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡉⠒⠦⠤⠤⢤⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣓⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⠀⣠⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡌
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣽⣿⣍</div>
+        </div>
+
+        <section class="nivel-section basico">
+            <h2>Nível Básico</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Introdução ao JavaScript</h3>
+                    <span class="numero">Artigo 1 | Página 1</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>JavaScript</strong> é a linguagem que dá interatividade à web. Pode ser usada no navegador (frontend) e no servidor (Node.js).</p>
+                    
+                    <p><strong>Adicione JS ao HTML:</strong></p>
+                    <pre><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Variáveis e Tipos</h3>
+                    <span class="numero">Artigo 2 | Página 1</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Três formas de declarar:</strong></p>
+                    <pre><code>var nome = "Ana";
+let idade = 25;
+const PI = 3.14;</code></pre>
+
+                    <p>Tipos principais: <code>number</code>, <code>string</code>, <code>boolean</code>, <code>null</code>, <code>undefined</code> e <code>object</code>.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. Funções e Eventos</h3>
+                    <span class="numero">Artigo 3 | Página 2</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>function ola() { 
+    alert("Olá!"); 
+}
+
+document.querySelector("button")
+    .addEventListener("click", ola);</code></pre>
+
+                    <p><strong>Eventos:</strong> click, input, submit, mouseover.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. Condicionais e Loops</h3>
+                    <span class="numero">Artigo 4 | Página 2</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>if (idade >= 18) {
+    console.log("Adulto");
+} else {
+    console.log("Menor");
+}
+
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Manipulação do DOM</h3>
+                    <span class="numero">Artigo 5 | Página 3</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>const titulo = document.querySelector("h1");
+titulo.textContent = "Novo título!";
+titulo.style.color = "red";</code></pre>
+
+                    <p>Permite criar, remover e editar elementos da página.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="nivel-section intermediario">
+            <h2>Nível Intermediário</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Arrays e Objetos</h3>
+                    <span class="numero">Artigo 6 | Página 4</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>let numeros = [1, 2, 3];
+let pessoa = { nome: "João", idade: 20 };</code></pre>
+
+                    <p><strong>Métodos úteis:</strong> <code>map()</code>, <code>filter()</code>, <code>reduce()</code>.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Funções de Alta Ordem</h3>
+                    <span class="numero">Artigo 7 | Página 4</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Funções que recebem ou retornam outras funções:</p>
+                    <pre><code>function aplicar(fn, valor) { 
+    return fn(valor); 
+}
+
+aplicar(console.log, "Olá!");</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. JSON e Armazenamento Local</h3>
+                    <span class="numero">Artigo 8 | Página 5</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Salvar dados no navegador:</strong></p>
+                    <pre><code>localStorage.setItem("nome", "Ana");
+let nome = localStorage.getItem("nome");</code></pre>
+
+                    <p>JSON converte objetos para texto.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. Manipulação de Formulários</h3>
+                    <span class="numero">Artigo 9 | Página 5</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>form.addEventListener("submit", e => {
+    e.preventDefault();
+    console.log(input.value);
+});</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Promises</h3>
+                    <span class="numero">Artigo 10 | Página 6</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>fetch("https://api.github.com")
+    .then(res => res.json())
+    .then(data => console.log(data))
+    .catch(err => console.error(err));</code></pre>
+                </div>
+            </article>
+        </section>
+
+        <section class="nivel-section avancado">
+            <h2>Nível Avançado</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Módulos ES6</h3>
+                    <span class="numero">Artigo 11 | Página 7</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>// arquivo math.js
+export function soma(a, b) { 
+    return a + b; 
+}
+
+// main.js
+import { soma } from "./math.js";</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Fetch API</h3>
+                    <span class="numero">Artigo 12 | Página 7</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <pre><code>async function buscar() {
+    const res = await fetch("https://api.github.com");
+    const data = await res.json();
+    console.log(data);
+}</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. Programação Assíncrona</h3>
+                    <span class="numero">Artigo 13 | Página 8</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Controle de tarefas simultâneas usando <code>async/await</code> e <code>promises</code>.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. Frameworks</h3>
+                    <span class="numero">Artigo 14 | Página 8</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Exemplo com React:</strong></p>
+                    <pre><code>function App() { 
+    return &lt;h1&gt;Olá, mundo!&lt;/h1&gt;; 
+}</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Feito por Muffy</h3>
+                    <span class="numero">Artigo 15 | Página 9</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Este conteúdo foi criado por Muffy. Visite o GitHub: <a href="https://github.com/RomanticMuffy" target="_blank">RomanticMuffy</a></p>
+                </div>
+            </article>
+        </section>
+
+    <section class="quiz-section">
+        <h2>JavaScript - Quiz</h2>
+        
+        <form id="quizForm">
+            <div class="quiz-item" data-correct="b">
+                <h3>1. Qual palavra-chave declara uma variável que pode mudar?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q1" value="a"> a) const</label></li>
+                    <li><label><input type="radio" name="q1" value="b"> b) let</label></li>
+                    <li><label><input type="radio" name="q1" value="c"> c) static</label></li>
+                    <li><label><input type="radio" name="q1" value="d"> d) define</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q1"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="b">
+                <h3>2. O que o método querySelector() faz?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q2" value="a"> a) Cria um novo elemento</label></li>
+                    <li><label><input type="radio" name="q2" value="b"> b) Seleciona o primeiro elemento que corresponde ao seletor</label></li>
+                    <li><label><input type="radio" name="q2" value="c"> c) Remove um elemento</label></li>
+                    <li><label><input type="radio" name="q2" value="d"> d) Executa uma função</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q2"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="c">
+                <h3>3. Qual símbolo é usado para comparação estrita?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q3" value="a"> a) ==</label></li>
+                    <li><label><input type="radio" name="q3" value="b"> b) =</label></li>
+                    <li><label><input type="radio" name="q3" value="c"> c) ===</label></li>
+                    <li><label><input type="radio" name="q3" value="d"> d) =></label></li>
+                </ul>
+                <div class="quiz-result" id="result-q3"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="b">
+                <h3>4. O que JSON.parse() faz?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q4" value="a"> a) Converte um objeto em texto</label></li>
+                    <li><label><input type="radio" name="q4" value="b"> b) Converte um texto JSON em objeto</label></li>
+                    <li><label><input type="radio" name="q4" value="c"> c) Cria um arquivo JSON</label></li>
+                    <li><label><input type="radio" name="q4" value="d"> d) Remove propriedades</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q4"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="c">
+                <h3>5. O que é uma Promise em JavaScript?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q5" value="a"> a) Um tipo de laço</label></li>
+                    <li><label><input type="radio" name="q5" value="b"> b) Uma função de repetição</label></li>
+                    <li><label><input type="radio" name="q5" value="c"> c) Um objeto que representa uma operação assíncrona</label></li>
+                    <li><label><input type="radio" name="q5" value="d"> d) Uma estrutura condicional</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q5"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="d">
+                <h3>6. Qual evento é disparado quando um botão é clicado?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q6" value="a"> a) hover</label></li>
+                    <li><label><input type="radio" name="q6" value="b"> b) submit</label></li>
+                    <li><label><input type="radio" name="q6" value="c"> c) press</label></li>
+                    <li><label><input type="radio" name="q6" value="d"> d) click</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q6"></div>
+            </div>
+
+            <div class="quiz-submit">
+                <button type="button" onclick="checkQuiz('quizForm')">Verificar Respostas</button>
+            </div>
+            <div class="quiz-score" id="quizScore"></div>
+        </form>
+    </section>
+    </div>
+
+    <footer>
+        <p>feito por muffy | <a href="https://github.com/RomanticMuffy" target="_blank">RomanticMuffy</a></p>
+    </footer>
+</body>
+</html>

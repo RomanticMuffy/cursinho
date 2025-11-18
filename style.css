@@ -1,0 +1,488 @@
+/* Fonte Monoid */
+@font-face {
+    font-family: 'Monoid';
+    src: url('fonts/Monoid-a0-a1-a3-al-ad-aa.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Estilo Matrix */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --matrix-dark: #020204;
+    --matrix-mid: #204829;
+    --matrix-bright: #22b455;
+    --matrix-soft: #80ce87;
+    --matrix-light: #92e5a1;
+}
+
+body {
+    font-family: 'Monoid', monospace;
+    background-color: var(--matrix-dark);
+    color: var(--matrix-light);
+    line-height: 1.5;
+    font-size: 0.7rem; /* 30% smaller */
+}
+
+/* Página Inicial */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 14px; /* 30% smaller */
+}
+
+/* Header */
+.header {
+    max-width: 35%; /* 30% smaller */
+    height: auto;
+    margin: 6px 0; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+}
+
+.bazinga {
+    max-width: 70px; /* 30% smaller */
+    margin: 6px 0; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+}
+
+.home-container h1 {
+    font-size: 11.2px; /* 30% smaller */
+    margin: 6px 0; /* 30% smaller */
+    text-align: center;
+    color: var(--matrix-light);
+}
+
+.home-container h2 {
+    font-size: 8.4px; /* 30% smaller */
+    margin: 4px 0; /* 30% smaller */
+    text-align: center;
+    color: var(--matrix-soft);
+}
+
+.home-container section {
+    margin: 8px 0; /* 30% smaller */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px; /* 30% smaller */
+}
+
+.home-container article {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* 30% smaller */
+    flex-wrap: wrap;
+}
+
+/* Navegação */
+nav {
+    background-color: var(--matrix-dark);
+    padding: 7px; /* 30% smaller */
+    text-align: center;
+    margin-bottom: 14px; /* 30% smaller */
+    border-bottom: 1px solid var(--matrix-mid);
+}
+
+nav a {
+    color: var(--matrix-light);
+    text-decoration: none;
+    margin: 0 8px; /* 30% smaller */
+    font-size: 9.8px; /* 30% smaller */
+    letter-spacing: 0.1em;
+}
+
+nav a:hover {
+    color: var(--matrix-bright);
+}
+
+/* Container Principal */
+.container {
+    max-width: 700px; /* 30% smaller */
+    margin: 0 auto;
+    padding: 11px; /* 30% smaller */
+    background-color: var(--matrix-dark);
+    border: 1px solid var(--matrix-mid);
+}
+
+.ascii-art {
+    font-family: 'Monoid', monospace;
+    font-size: 5.6px; /* 30% smaller */
+    line-height: 1.2;
+    color: var(--matrix-bright);
+    white-space: pre;
+    text-align: left;
+    overflow-x: auto;
+    margin: 7px 0; /* 30% smaller */
+}
+
+/* Cabeçalho do Jornal */
+.jornal-header {
+    border-bottom: 2px solid var(--matrix-bright);
+    padding-bottom: 8px; /* 30% smaller */
+    margin-bottom: 14px; /* 30% smaller */
+    text-align: center;
+}
+
+.jornal-header h1 {
+    font-size: 18.2px; /* 30% smaller */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin-bottom: 4px; /* 30% smaller */
+    color: var(--matrix-bright);
+}
+
+.jornal-header .data {
+    font-size: 8.4px; /* 30% smaller */
+    color: var(--matrix-soft);
+    font-style: normal;
+}
+
+/* Seções de Nível */
+.nivel-section {
+    margin: 17px 0; /* 30% smaller */
+    padding: 11px; /* 30% smaller */
+    border-left: 3px solid var(--matrix-bright);
+    background-color: var(--matrix-dark);
+}
+
+.nivel-section.basico {
+    border-left-color: var(--matrix-soft);
+}
+
+.nivel-section.intermediario {
+    border-left-color: var(--matrix-bright);
+}
+
+.nivel-section.avancado {
+    border-left-color: var(--matrix-mid);
+}
+
+.nivel-section h2 {
+    font-size: 12.6px; /* 30% smaller */
+    margin-bottom: 10px; /* 30% smaller */
+    color: var(--matrix-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+/* Artigos */
+.artigo {
+    margin: 13px 0; /* 30% smaller */
+    padding: 13px; /* 30% smaller */
+    background-color: var(--matrix-dark);
+    border: 1px solid var(--matrix-mid);
+    page-break-inside: avoid;
+}
+
+.artigo-header {
+    border-bottom: 1px solid var(--matrix-mid);
+    padding-bottom: 4px; /* 30% smaller */
+    margin-bottom: 7px; /* 30% smaller */
+}
+
+.artigo-header h3 {
+    font-size: 12.6px; /* 30% smaller */
+    color: var(--matrix-light);
+    margin-bottom: 1px; /* 30% smaller */
+}
+
+.artigo-header .numero {
+    font-size: 7.7px; /* 30% smaller */
+    color: var(--matrix-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+.artigo-imagem {
+    width: 100%;
+    max-width: 182px; /* 30% smaller */
+    height: 119px; /* 30% smaller */
+    object-fit: cover;
+    margin: 7px 0; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+    float: right;
+    margin-left: 8px; /* 30% smaller */
+    filter: grayscale(0.2) contrast(1.1);
+}
+
+.artigo-conteudo {
+    text-align: left;
+    font-size: 9.8px; /* 30% smaller */
+    line-height: 1.6;
+}
+
+.artigo-conteudo p {
+    margin-bottom: 10px; /* 30% smaller */
+}
+
+.artigo-conteudo code {
+    background-color: var(--matrix-dark);
+    padding: 1px 3px; /* 30% smaller */
+    font-family: 'Monoid', monospace;
+    font-size: 9.1px; /* 30% smaller */
+    color: var(--matrix-soft);
+    border: 1px solid var(--matrix-mid);
+}
+
+.artigo-conteudo pre {
+    background-color: var(--matrix-dark);
+    color: var(--matrix-light);
+    padding: 8px; /* 30% smaller */
+    overflow-x: auto;
+    margin: 7px 0; /* 30% smaller */
+    font-family: 'Monoid', monospace;
+    font-size: 8.4px; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+}
+
+.artigo-conteudo pre code {
+    background-color: transparent;
+    color: var(--matrix-light);
+    padding: 0;
+}
+
+.artigo-conteudo ul, .artigo-conteudo ol {
+    margin: 7px 0; /* 30% smaller */
+    padding-left: 13px; /* 30% smaller */
+}
+
+.artigo-conteudo li {
+    margin-bottom: 3px; /* 30% smaller */
+}
+
+.destaque {
+    background-color: var(--matrix-dark);
+    padding: 7px; /* 30% smaller */
+    border-left: 3px solid var(--matrix-bright);
+    margin: 7px 0; /* 30% smaller */
+    font-style: normal;
+    color: var(--matrix-soft);
+}
+
+/* Ícones */
+.icone {
+    width: 28px; /* 30% smaller */
+    height: 28px; /* 30% smaller */
+    margin: 3px; /* 30% smaller */
+}
+
+/* Botões */
+button {
+    background-color: transparent;
+    color: var(--matrix-light);
+    padding: 3px 8px; /* 30% smaller */
+    border: 1px solid var(--matrix-bright);
+    cursor: pointer;
+    font-size: 7px; /* 30% smaller */
+    margin: 3px; /* 30% smaller */
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-family: 'Monoid', monospace;
+}
+
+button a {
+    color: var(--matrix-light);
+    text-decoration: none;
+}
+
+button:hover {
+    background-color: var(--matrix-mid);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .jornal-header h1 {
+        font-size: 12.6px; /* 30% smaller */
+        letter-spacing: 0.2em;
+    }
+    
+    .artigo-imagem {
+        float: none;
+        width: 100%;
+        margin: 7px 0; /* 30% smaller */
+    }
+    
+    .nivel-section h2 {
+        font-size: 11.2px; /* 30% smaller */
+        letter-spacing: 0.15em;
+    }
+    
+    .artigo-header h3 {
+        font-size: 11.2px; /* 30% smaller */
+    }
+}
+
+/* Limpar floats */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Formulários */
+form {
+    margin: 14px 0; /* 30% smaller */
+}
+
+fieldset {
+    border: 1px solid var(--matrix-mid);
+    padding: 11px; /* 30% smaller */
+    margin: 11px 0; /* 30% smaller */
+    background-color: var(--matrix-dark);
+}
+
+legend {
+    color: var(--matrix-bright);
+    font-size: 9.8px; /* 30% smaller */
+    padding: 0 6px; /* 30% smaller */
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+label {
+    color: var(--matrix-light);
+    font-size: 8.4px; /* 30% smaller */
+    display: block;
+    margin: 6px 0; /* 30% smaller */
+    cursor: pointer;
+    padding: 3px 0; /* 30% smaller */
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    margin-right: 6px; /* 30% smaller */
+    accent-color: var(--matrix-bright);
+    cursor: pointer;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    background-color: var(--matrix-dark);
+    border: 1px solid var(--matrix-mid);
+    color: var(--matrix-light);
+    padding: 6px; /* 30% smaller */
+    font-family: 'Monoid', monospace;
+    font-size: 8.4px; /* 30% smaller */
+    width: 100%;
+    max-width: 350px; /* 30% smaller */
+    margin: 6px 0; /* 30% smaller */
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--matrix-bright);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 56px; /* 30% smaller */
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+textarea::placeholder {
+    color: var(--matrix-soft);
+    opacity: 0.6;
+}
+
+/* Quiz */
+.quiz-section {
+    margin: 21px 0; /* 30% smaller */
+    padding: 14px; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+    background-color: var(--matrix-dark);
+}
+
+.quiz-section h2 {
+    font-size: 12.6px; /* 30% smaller */
+    color: var(--matrix-bright);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 14px; /* 30% smaller */
+    border-bottom: 1px solid var(--matrix-mid);
+    padding-bottom: 7px; /* 30% smaller */
+}
+
+.quiz-item {
+    margin: 14px 0; /* 30% smaller */
+    padding: 10px; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+    background-color: var(--matrix-dark);
+}
+
+.quiz-item h3 {
+    font-size: 9.8px; /* 30% smaller */
+    color: var(--matrix-light);
+    margin-bottom: 8px; /* 30% smaller */
+}
+
+.quiz-options {
+    list-style: none;
+    padding: 0;
+    margin: 7px 0; /* 30% smaller */
+}
+
+.quiz-options li {
+    margin: 6px 0; /* 30% smaller */
+}
+
+.quiz-options label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: var(--matrix-soft);
+    font-size: 8.4px; /* 30% smaller */
+}
+
+.quiz-options input[type="radio"] {
+    margin-right: 7px; /* 30% smaller */
+}
+
+.quiz-result {
+    margin-top: 7px; /* 30% smaller */
+    padding: 6px; /* 30% smaller */
+    font-size: 7.7px; /* 30% smaller */
+    border: 1px solid var(--matrix-mid);
+}
+
+.quiz-result.correct {
+    color: var(--matrix-bright);
+    background-color: var(--matrix-dark);
+    border-color: var(--matrix-bright);
+}
+
+.quiz-result.incorrect {
+    color: var(--matrix-mid);
+    background-color: var(--matrix-dark);
+    border-color: var(--matrix-mid);
+}
+
+.quiz-submit {
+    margin-top: 14px; /* 30% smaller */
+}
+
+.quiz-score {
+    margin-top: 14px; /* 30% smaller */
+    padding: 10px; /* 30% smaller */
+    border: 1px solid var(--matrix-bright);
+    background-color: var(--matrix-dark);
+    text-align: center;
+    font-size: 9.8px; /* 30% smaller */
+    color: var(--matrix-light);
+}

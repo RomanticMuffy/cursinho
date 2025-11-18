@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>muffy ░░░░░░░░</title>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Início</a>
+        <a href="py.html">Python</a>
+        <a href="js.html">JavaScript</a>
+        <a href="html_css.html">HTML & CSS</a>
+    </nav>
+    
+    <div class="container">
+        <div class="jornal-header">
+            <h1>Python</h1>
+            <div class="data ascii-art">⠀⠀⠀⠀⢀⡟⠁⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀
+⠀⠀⠀⠀⡾⠃⢴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀
+⠀⠀⠀⣸⠁⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀
+⠀⠀⠀⡇⡀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀
+⠀⠀⢸⣵⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⣼⢿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠉⢸⢼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⢹⣿⣻⠉⠻⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⣼⣿⡇⠀⠘⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⣿⢻⠀⠀⠐⣿⡇⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠋⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
+⠀⠀⠀⠘⠃⠙⢿⣿⣿⣿⣿⣿⣟⣙⢛⣿⠀⠀⣿⢸⡀⠀⠀⢻⡇⢺⣹⣿⡏⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⠀⠀
+⠀⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣟⠉⠙⠻⣿⣶⣤⣿⡋⠃⠀⠀⢹⠀⢸⡟⣿⠃⣿⠿⣿⣿⣿⢹⣿⡇⠀⢨⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠈⣿⣿⣿⣿⢀⣤⣄⡀⠀⠉⠛⢿⣆⠀⠀⣼⡄⠈⢁⣿⡄⠛⠀⠀⠹⣿⠈⠿⠀⠀⠈⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⢠⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣿⡿⣿⣿⡈⢙⣿⣿⣷⣄⣰⣄⠈⠃⠀⠀⠀⠀⠀⣿⠃⡤⡶⠷⠿⣿⣷⣦⣤⣀⠀⠟⠙⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⡞⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢿⠃⢻⣿⡇⠙⣾⣿⣿⣿⣿⣿⡧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡤⠤⠉⠙⠛⠿⣶⣤⣈⢻⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠋⠈⣿⣿⣿⣿⡏⢸⠃⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢸⡀⠀⢻⣇⠀⠀⠉⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠻⣷⣤⣤⣀⠀⠀⠉⠙⠻⣿⣇⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⣸⢡⣿⣿⣿⣿⡇⡎⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⢿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢲⣿⣾⣿⣿⣿⡷⣦⣤⠀⠘⠆⣽⣿⣿⣿⣿⣿⣿⣿⣿⠞⢁⣾⣿⣿⣿⣿⣇⡇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⠿⠿⢿⠿⠟⠃⠀⠀⠀⢿⣿⢿⣿⣿⣿⣿⡟⠁⣠⣿⣿⣿⣿⣿⠋⣿⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣷⡀⠀⠀⠀⠀⠀⠀⢠⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢼⣿⣿⣮⣛⡻⣿⣷⣿⣿⣿⣿⣿⣿⣿⡏⠀⢹⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣷⣄⠀⠀⠀⠀⠠⣟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⢹⣿⡿⣫⣿⣿⣿⣿⣿⣿⣿⡏⣿⡟⠀⠀⠈⠁⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣧⡀⠀⠀⠄⠈⠛⡿⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡜⢸⣫⣾⣿⣿⣿⣄⠉⠉⠙⠟⠀⠿⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣞⡠⣿⣿⣿⣿⣿⣿⣿⡳⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣿⣷⣄⠀⠀⠀⠈⠙⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣶⠿⠋⣀⣿⣿⣿⣿⣿⣿⣧⠟⡇⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣶⣿⣾⣿⡟⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠤⣖⣮⠟⠋⣡⠴⠚⢁⣿⣿⣿⣿⣿⣿⣟⣿⡇⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⣉⣼⣿⣿⣿⣿⡇⠀⠉⠳⢤⣄⣀⣀⣀⣤⣰⣠⠼⠿⠚⠋⣁⡠⠖⠋⠁⠀⠀⣸⣿⣿⣿⣿⣿⠷⣜⡆⡷⠈⠦⡠⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⣠⠤⣶⣞⣩⣶⣿⣿⣿⣿⣿⣿⣿⣷⠏⠀⠀⠀⠀⢳⡄⠀⠁⠁⠀⢄⣤⠤⠖⠋⠁⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⢿⣿⣆⡀⠘⢦⡀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣀⡤⠚⠉⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠀⠀⠀⣠⣶⣿⣿⣗⠒⠚⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⣿⣿⣿⣿⣿⡿⣿⣿⣿⣿⣤⡀⠙⢦⡀⠀⠀⠀⠀
+⠀⠀⠴⣚⣥⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⢀⣤⣾⣿⣿⣿⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠱⣄⠀⠀⠀
+⣠⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣴⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡀⢸⢣⡀⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⡃⠉⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡉⠒⠦⠤⠤⢤⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣓⠀
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⠀⣠⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡌
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣽⣿⣍</div>
+        </div>
+
+        <!-- Nível Básico -->
+        <section class="nivel-section basico">
+            <h2>Nível Básico</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Introdução ao Python</h3>
+                    <span class="numero">Artigo 1 | Página 1</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Python</strong> é uma linguagem de programação de alto nível, conhecida por sua simplicidade e legibilidade. Criada por Guido van Rossum, ela é usada em áreas como ciência de dados, automação, web e inteligência artificial.</p>
+                    
+                    <p><strong>Para começar:</strong></p>
+                    <ul>
+                        <li><strong>Instalação:</strong> baixe no site oficial python.org.</li>
+                        <li><strong>Editor recomendado:</strong> VS Code ou PyCharm.</li>
+                    </ul>
+
+                    <p><strong>Primeiro código:</strong></p>
+                    <pre><code>print("Hello, World!")</code></pre>
+
+                    <div class="destaque">
+                        <strong>Dica:</strong> use sempre identação (quatro espaços) para definir blocos de código.
+                    </div>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Variáveis e Tipos de Dados</h3>
+                    <span class="numero">Artigo 2 | Página 1</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Variáveis são "caixas" que armazenam valores.</p>
+                    
+                    <p><strong>Tipos básicos:</strong></p>
+                    <ul>
+                        <li><code>int</code> → números inteiros (10)</li>
+                        <li><code>float</code> → números decimais (3.14)</li>
+                        <li><code>str</code> → textos ("Olá")</li>
+                        <li><code>bool</code> → valores lógicos (True ou False)</li>
+                    </ul>
+
+                    <p><strong>Conversão entre tipos:</strong></p>
+                    <pre><code>idade = int("25")</code></pre>
+
+                    <p>Python é dinamicamente tipado, ou seja, você não precisa declarar o tipo antes de usar.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. Operadores e Condicionais</h3>
+                    <span class="numero">Artigo 3 | Página 1</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Operadores:</strong></p>
+                    <ul>
+                        <li><strong>Aritméticos:</strong> +, -, *, /, //, %, **</li>
+                        <li><strong>Lógicos:</strong> and, or, not</li>
+                        <li><strong>Comparação:</strong> ==, !=, >, <, >=, <=</li>
+                    </ul>
+
+                    <p><strong>Condicional:</strong></p>
+                    <pre><code>if idade >= 18:
+    print("Maior de idade")
+else:
+    print("Menor de idade")</code></pre>
+
+                    <p>O bloco de código é definido pela indentação.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. Laços de Repetição</h3>
+                    <span class="numero">Artigo 4 | Página 2</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Laços executam ações várias vezes.</p>
+                    
+                    <p><strong>Exemplo com for:</strong></p>
+                    <pre><code>for i in range(5):
+    print(i)</code></pre>
+
+                    <p><strong>Com while:</strong></p>
+                    <pre><code>x = 0
+while x < 5:
+    print(x)
+    x += 1</code></pre>
+
+                    <p>Use <code>break</code> para parar e <code>continue</code> para pular uma iteração.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Listas e Tuplas</h3>
+                    <span class="numero">Artigo 5 | Página 2</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p><strong>Listas são mutáveis:</strong></p>
+                    <pre><code>numeros = [1, 2, 3]
+numeros.append(4)</code></pre>
+
+                    <p><strong>Tuplas são imutáveis:</strong></p>
+                    <pre><code>coordenadas = (10, 20)</code></pre>
+
+                    <p><strong>Métodos úteis:</strong></p>
+                    <ul>
+                        <li><code>len(lista)</code> → tamanho</li>
+                        <li><code>sort()</code> → ordenar</li>
+                        <li><code>remove(valor)</code> → remover elemento</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <!-- Nível Intermediário -->
+        <section class="nivel-section intermediario">
+            <h2>Nível Intermediário</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Dicionários e Conjuntos</h3>
+                    <span class="numero">Artigo 6 | Página 3</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Dicionários armazenam pares chave: valor:</p>
+                    <pre><code>pessoa = {"nome": "Ana", "idade": 25}
+print(pessoa["nome"])</code></pre>
+
+                    <p><strong>Métodos úteis:</strong> <code>keys()</code>, <code>values()</code>, <code>items()</code>.</p>
+
+                    <p>Conjuntos (sets) armazenam valores únicos:</p>
+                    <pre><code>frutas = {"maçã", "banana", "maçã"}
+# Resultado: {'maçã', 'banana'}</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Funções e Escopo</h3>
+                    <span class="numero">Artigo 7 | Página 3</span>
+                </div>
+                <div class="artigo-conteudo">
+                    <p>Funções evitam repetição de código:</p>
+                    <pre><code>def saudacao(nome):
+    return f"Olá, {nome}!"</code></pre>
+
+                    <p><strong>Escopo local:</strong> variável usada dentro da função.</p>
+                    <p><strong>Escopo global:</strong> variável visível fora da função.</p>
+
+                    <div class="destaque">
+                        Use funções para modularizar e deixar o código limpo.
+                    </div>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. Módulos e Pacotes</h3>
+                    <span class="numero">Artigo 8 | Página 4</span>
+                </div>
+modulos"Módulos Python""this.src='https://via.placeholder.com/400x250/34495e/ffffff?text=Módulos'">
+                <div class="artigo-conteudo">
+                    <p>Você pode importar bibliotecas prontas:</p>
+                    <pre><code>import math
+print(math.sqrt(16))</code></pre>
+
+                    <p><strong>Criar módulo próprio:</strong></p>
+                    <pre><code># arquivo util.py
+def dobro(x): return x * 2
+
+# arquivo principal
+from util import dobro</code></pre>
+
+                    <p>Use <code>pip install nome_do_pacote</code> para instalar pacotes externos.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. Manipulação de Arquivos</h3>
+                    <span class="numero">Artigo 9 | Página 4</span>
+                </div>
+arquivos"Arquivos Python""this.src='https://via.placeholder.com/400x250/95a5a6/ffffff?text=Arquivos'">
+                <div class="artigo-conteudo">
+                    <p>Permite salvar e ler dados:</p>
+                    <pre><code>with open("dados.txt", "w") as f:
+    f.write("Olá, mundo!")</code></pre>
+
+                    <ul>
+                        <li><code>"r"</code> → leitura</li>
+                        <li><code>"w"</code> → escrita</li>
+                        <li><code>"a"</code> → append</li>
+                    </ul>
+
+                    <div class="destaque">
+                        O bloco <code>with</code> fecha o arquivo automaticamente.
+                    </div>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Tratamento de Exceções</h3>
+                    <span class="numero">Artigo 10 | Página 5</span>
+                </div>
+excecoes"Exceções Python""this.src='https://via.placeholder.com/400x250/e74c3c/ffffff?text=Exceções'">
+                <div class="artigo-conteudo">
+                    <p>Evita erros que interrompem o programa:</p>
+                    <pre><code>try:
+    n = int(input("Número: "))
+    print(10 / n)
+except ZeroDivisionError:
+    print("Não divida por zero!")
+except ValueError:
+    print("Digite um número válido.")
+finally:
+    print("Encerrando...")</code></pre>
+                </div>
+            </article>
+        </section>
+
+        <!-- Nível Avançado -->
+        <section class="nivel-section avancado">
+            <h2>Nível Avançado</h2>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>1. Programação Orientada a Objetos</h3>
+                    <span class="numero">Artigo 11 | Página 6</span>
+                </div>
+poo"POO Python""this.src='https://via.placeholder.com/400x250/8e44ad/ffffff?text=POO'">
+                <div class="artigo-conteudo">
+                    <p>Define estruturas complexas usando classes:</p>
+                    <pre><code>class Pessoa:
+    def __init__(self, nome):
+        self.nome = nome
+    
+    def falar(self):
+        print(f"Olá, meu nome é {self.nome}")</code></pre>
+
+                    <p>Permite herança, encapsulamento e reutilização de código.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>2. Decoradores e Funções Lambda</h3>
+                    <span class="numero">Artigo 12 | Página 6</span>
+                </div>
+decoradores"Decoradores Python""this.src='https://via.placeholder.com/400x250/1abc9c/ffffff?text=Decoradores'">
+                <div class="artigo-conteudo">
+                    <p><strong>Lambda:</strong> funções anônimas simples:</p>
+                    <pre><code>soma = lambda x, y: x + y</code></pre>
+
+                    <p><strong>Decoradores:</strong> modificam funções:</p>
+                    <pre><code>def log(func):
+    def wrapper():
+        print("Executando função...")
+        func()
+    return wrapper
+
+@log
+def ola(): print("Olá!")</code></pre>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>3. Manipulação de Dados com Pandas</h3>
+                    <span class="numero">Artigo 13 | Página 7</span>
+                </div>
+pandas"Pandas Python""this.src='https://via.placeholder.com/400x250/2980b9/ffffff?text=Pandas'">
+                <div class="artigo-conteudo">
+                    <p>Pandas é usado em análise de dados:</p>
+                    <pre><code>import pandas as pd
+df = pd.read_csv("dados.csv")
+print(df.head())</code></pre>
+
+                    <p>Permite filtrar, agrupar e visualizar dados facilmente.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>4. APIs e Requisições Web</h3>
+                    <span class="numero">Artigo 14 | Página 7</span>
+                </div>
+apis"APIs Python""this.src='https://via.placeholder.com/400x250/27ae60/ffffff?text=APIs'">
+                <div class="artigo-conteudo">
+                    <p>Com o módulo requests:</p>
+                    <pre><code>import requests
+r = requests.get("https://api.github.com/users/octocat")
+print(r.json())</code></pre>
+
+                    <p>Permite integrar seu programa com APIs externas.</p>
+                </div>
+            </article>
+
+            <article class="artigo clearfix">
+                <div class="artigo-header">
+                    <h3>5. Criação de APIs com Flask</h3>
+                    <span class="numero">Artigo 15 | Página 8</span>
+                </div>
+flask"Flask Python""this.src='https://via.placeholder.com/400x250/ecf0f1/2c3e50?text=Flask'">
+                <div class="artigo-conteudo">
+                    <pre><code>from flask import Flask, jsonify
+app = Flask(__name__)
+
+@app.route("/api")
+def home():
+    return jsonify({"mensagem": "Olá, mundo!"})
+
+app.run()</code></pre>
+
+                    <p>Framework simples e poderoso para aplicações web.</p>
+                </div>
+        </article>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+        <h2>Python - Quiz</h2>
+        
+        <form id="quizForm">
+            <div class="quiz-item" data-correct="c">
+                <h3>1. Qual comando é usado para exibir algo na tela em Python?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q1" value="a"> a) echo()</label></li>
+                    <li><label><input type="radio" name="q1" value="b"> b) display()</label></li>
+                    <li><label><input type="radio" name="q1" value="c"> c) print()</label></li>
+                    <li><label><input type="radio" name="q1" value="d"> d) show()</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q1"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="b">
+                <h3>2. Qual destas estruturas é imutável em Python?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q2" value="a"> a) lista</label></li>
+                    <li><label><input type="radio" name="q2" value="b"> b) tupla</label></li>
+                    <li><label><input type="radio" name="q2" value="c"> c) dicionário</label></li>
+                    <li><label><input type="radio" name="q2" value="d"> d) conjunto</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q2"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="a">
+                <h3>3. Qual é o resultado de 3 * "A"?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q3" value="a"> a) "AAA"</label></li>
+                    <li><label><input type="radio" name="q3" value="b"> b) "A3"</label></li>
+                    <li><label><input type="radio" name="q3" value="c"> c) erro</label></li>
+                    <li><label><input type="radio" name="q3" value="d"> d) 9</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q3"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="c">
+                <h3>4. Qual biblioteca é usada para análise de dados?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q4" value="a"> a) math</label></li>
+                    <li><label><input type="radio" name="q4" value="b"> b) random</label></li>
+                    <li><label><input type="radio" name="q4" value="c"> c) pandas</label></li>
+                    <li><label><input type="radio" name="q4" value="d"> d) sys</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q4"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="a">
+                <h3>5. O que significa @ em Python quando usado antes de uma função?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q5" value="a"> a) é um decorador</label></li>
+                    <li><label><input type="radio" name="q5" value="b"> b) é um operador de multiplicação</label></li>
+                    <li><label><input type="radio" name="q5" value="c"> c) é um comentário</label></li>
+                    <li><label><input type="radio" name="q5" value="d"> d) é uma anotação de tipo</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q5"></div>
+            </div>
+
+            <div class="quiz-item" data-correct="b">
+                <h3>6. O que o código if __name__ == "__main__": faz?</h3>
+                <ul class="quiz-options">
+                    <li><label><input type="radio" name="q6" value="a"> a) Verifica o tipo da variável main</label></li>
+                    <li><label><input type="radio" name="q6" value="b"> b) Executa o código apenas se o arquivo for principal</label></li>
+                    <li><label><input type="radio" name="q6" value="c"> c) Cria uma função main</label></li>
+                    <li><label><input type="radio" name="q6" value="d"> d) Importa o módulo principal</label></li>
+                </ul>
+                <div class="quiz-result" id="result-q6"></div>
+            </div>
+
+            <div class="quiz-submit">
+                <button type="button" onclick="checkQuiz('quizForm')">Verificar Respostas</button>
+            </div>
+            <div class="quiz-score" id="quizScore"></div>
+        </form>
+    </section>
+    </div>
+
+    <footer>
+        <p>feito por muffy | <a href="https://github.com/RomanticMuffy" target="_blank">RomanticMuffy</a></p>
+    </footer>
+</body>
+</html>
